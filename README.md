@@ -46,4 +46,4 @@ Small game mods that fit into the game as if they had always been there.
 
 ## About
 
-The mods are made with the help of AI ([Claude Code](https://claude.com/claude-code) by Anthropic), based on my design and testing. The details are in each repository.
+My mods are created with AI ([Claude Code](https://claude.com/claude-code) by Anthropic), simply because it is fast and efficient. The ideas, decisions and testing are mine. The details are in each repository.
