@@ -44,6 +44,24 @@ Small game mods that fit into the game as if they had always been there.
 </tr>
 </table>
 
+## 20 Minutes Till Dawn
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/tpnx/20MTD_PickupRange"><img src="https://raw.githubusercontent.com/tpnx/20MTD_PickupRange/main/docs/banner.jpg" alt="Pickup Range"></a>
+<br>Collect experience from much further away.
+<br><a href="https://www.nexusmods.com/20minutestildawn/mods/111">Nexus Mods</a> · <a href="https://github.com/tpnx/20MTD_PickupRange">Source</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/tpnx/20MTD_VortexExtension"><img src="https://raw.githubusercontent.com/tpnx/20MTD_VortexExtension/main/docs/banner.jpg" alt="Vortex Extension"></a>
+<br>Manage your mods with Vortex. BepInEx is set up for you.
+<br><a href="https://www.nexusmods.com/site/mods/2702">Nexus Mods</a> · <a href="https://github.com/tpnx/20MTD_VortexExtension">Source</a>
+</td>
+<td width="33%"></td>
+</tr>
+</table>
+
 ## About
 
 My mods are created with AI ([Claude Code](https://claude.com/claude-code) by Anthropic), simply because it is fast and efficient. The ideas, decisions and testing are mine. The details are in each repository.
