@@ -62,6 +62,24 @@ Small game mods that fit into the game as if they had always been there.
 </tr>
 </table>
 
+## Booster Pack Heroes
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/tpnx/BPH_AutoAim"><img src="https://raw.githubusercontent.com/tpnx/BPH_AutoAim/main/docs/banner.jpg" alt="Auto Aim"></a>
+<br>The cursor opens your loot, then guards the tower.
+<br><a href="https://github.com/tpnx/BPH_AutoAim/releases/latest">Download</a> · <a href="https://github.com/tpnx/BPH_AutoAim">Source</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/tpnx/BPH_VortexExtension"><img src="https://raw.githubusercontent.com/tpnx/BPH_VortexExtension/main/docs/banner.jpg" alt="Vortex Extension"></a>
+<br>Manage your mods with Vortex. BepInEx is set up for you.
+<br><a href="https://www.nexusmods.com/site/mods/3371">Nexus Mods</a> · <a href="https://github.com/tpnx/BPH_VortexExtension">Source</a>
+</td>
+<td width="33%"></td>
+</tr>
+</table>
+
 ## About
 
 My mods are created with AI ([Claude Code](https://claude.com/claude-code) by Anthropic), simply because it is fast and efficient. The ideas, decisions and testing are mine. The details are in each repository.
